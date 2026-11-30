@@ -30,10 +30,10 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-22.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Setup Pages
-        uses: actions/configure-pages@v3
-      - uses: actions/setup-node@v4
+        uses: actions/configure-pages@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 22.x
       - name: Install MyST
@@ -45,13 +45,15 @@ jobs:
       - name: Update package indexes
         run: sudo apt-get update
       - name: Install ImageMagick
-        run: sudo apt install imagemagick
+        run: sudo apt-get install -y imagemagick ghostscript webp
+      - name: Allow ImageMagick to read PDFs
+        run: sudo sed -i 's/rights="none" pattern="PDF"/rights="read|write" pattern="PDF"/' /etc/ImageMagick-6/policy.xml
       - name: Install sagemath
         run: sudo apt-get install sagemath-jupyter
       - name: Build HTML Assets
         run: myst build --execute --html
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: "./_build/html"
       - name: Deploy to GitHub Pages
