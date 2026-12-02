@@ -124,3 +124,18 @@ pre {
 
 img.spotlight {
 }
+
+/* Ikone v vrstici besedila, npr. <img src="..." class="inline" width="22px">.
+   mystmd sliko ovije v <picture class="inline">, tema pa vsem slikam nastavi
+   display: block (in navpične robove), zato bi bila vsaka ikona v svoji vrstici. */
+picture.inline {
+  display: inline;
+  margin: 0;
+}
+picture.inline img,
+img.inline {
+  display: inline-block;
+  vertical-align: middle;
+  margin-top: 0;
+  margin-bottom: 0;
+}
