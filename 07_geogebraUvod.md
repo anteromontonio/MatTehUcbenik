@@ -678,7 +678,7 @@ Na koncu naj bo vaša konstrukcija videti nekako takole:
 
 :::{code-cell} python
 :tags: remove-input
-IFrame("https://www.geogebra.org/material/iframe/id/qjmkhkwg/width/900/height/600/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/false/ctl/false", width="580px", height="600px", allowfullscreen=True)
+IFrame("https://www.geogebra.org/material/iframe/id/qjmkhkwg/width/900/height/600/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/false/ctl/false", width="580px", height="387px", allowfullscreen=True)
 :::
 ::::
 
@@ -717,7 +717,7 @@ Poskusite lahko kar s konstrukcijo tukaj:
 
 :::{code-cell} python
 :tags: remove-input
-IFrame("https://www.geogebra.org/material/iframe/id/qjmkhkwg/width/900/height/600/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/false/ctl/true", width="560px", height="400px", allowfullscreen=True)
+IFrame("https://www.geogebra.org/material/iframe/id/qjmkhkwg/width/900/height/600/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/false/ctl/true", width="560px", height="373px", allowfullscreen=True)
 :::
 
 ::::
@@ -761,7 +761,7 @@ Na koncu naj bo vaša konstrukcija videti nekako takole:
 
 :::{code-cell} python
 :tags: remove-input
-IFrame("https://www.geogebra.org/material/iframe/id/kj3d2jem/width/580/height/400/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/true/ld/false/sdz/true/ctl/false", width="560px", height="600px", allowfullscreen=True)
+IFrame("https://www.geogebra.org/material/iframe/id/kj3d2jem/width/580/height/400/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/true/rc/true/ld/false/sdz/true/ctl/false", width="560px", height="390px", allowfullscreen=True)
 :::
 
 ::::
@@ -801,7 +801,7 @@ Na koncu naj bo vaša konstrukcija videti nekako takole:
 
 :::{code-cell} python
 :tags: remove-input
-IFrame("https://www.geogebra.org/material/iframe/id/keuambxs/width/1271/height/679/border/888888/sfsb/true/smb/true/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/false/ctl/false", width="560px", height="600px", allowfullscreen=True)
+IFrame("https://www.geogebra.org/material/iframe/id/keuambxs/width/1271/height/679/border/888888/sfsb/true/smb/true/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/false/ctl/false", width="560px", height="305px", allowfullscreen=True)
 :::
 
 ::::
@@ -845,7 +845,7 @@ Na koncu naj bo vaša konstrukcija videti nekako takole:
 
 :::{code-cell} python
 :tags: remove-input
-IFrame("https://www.geogebra.org/material/iframe/id/rwcmkgfe/width/600/height/582/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/true/ctl/false", width="570px", height="600px", allowfullscreen=True)
+IFrame("https://www.geogebra.org/material/iframe/id/rwcmkgfe/width/600/height/582/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/true/ctl/false", width="570px", height="555px", allowfullscreen=True)
 :::
 
 ::::
